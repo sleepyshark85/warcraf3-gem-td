@@ -1,0 +1,66 @@
+﻿wave,creep,id,kind,v7.9_hp,v8.7_hp,v7.9_hidden_hp,v8.7_hidden_hp,v7.9_armor,v8.7_armor,v7.9_armor_type,v8.7_armor_type,v7.9_ehp_normal,v8.7_ehp_normal,v7.9_extreme_creep,v8.7_extreme_creep,v7.9_extreme_hp,v8.7_extreme_hp,v7.9_extreme_armor,v8.7_extreme_armor,speed,bounty,lives,v7.9_wave_gold,v8.7_wave_gold,v7.9_gold_so_far,v8.7_gold_so_far
+1,Summon Egg,h00D,ground,10,10,0,0,0,0,normal,normal,11,11,,,,,,,265,1.0,1,17.0,24.0,27.0,34.0
+2,Mini Gecko,h00Z,ground,25,25,0,0,0,0,medium,medium,28,28,,,,,,,265,1.0,1,19.0,28.0,46.0,62.0
+3,Cute Chicken,h010,ground,50,50,0,0,0,0,heavy,heavy,56,56,,,,,,,265,1.0,1,21.0,32.0,67.0,94.0
+4,Bat,h011,air,100,100,0,0,0,0,none,none,51,51,,,,,,,230,2.0,2,33.0,46.0,100.0,140.0
+5,Rockmen,h012,ground,100,100,0,0,0,0,fort,fort,112,112,,,,,,,200,2.0,2,35.0,50.0,135.0,190.0
+6,Bigger Rockmen,h013,ground,150,150,0,0,0,0,fort,fort,168,168,,,,,,,275,2.0,2,37.0,54.0,172.0,244.0
+7,Summon,h01C,boss,444,444,0,0,0,0,none,none,227,227,,,,,,,285,20.0,2,219.0,238.0,391.0,482.0
+8,Flying Machine,h01D,air,260,260,0,0,0,0,none,none,133,133,,,,,,,230,4.0,3,61.0,82.0,452.0,564.0
+9,Hoodsmen,h01E,ground,230,230,0,0,0,0,heavy,heavy,258,258,,,,,,,285,3.0,3,53.0,76.0,505.0,640.0
+10,Merc,h01F,ground,450,450,0,0,1,1,hero,hero,531,531,,,,,,,285,3.0,3,55.0,80.0,560.0,720.0
+11,Giant Slug,h01G,ground,530,530,0,0,1,1,fort,fort,625,625,,,,,,,285,3.0,3,57.0,84.0,617.0,804.0
+12,Green Dragon,h01H,air,600,600,0,0,1,1,none,none,323,323,,,,,,,250,5.0,4,79.0,108.0,696.0,912.0
+13,Long spider,h01I,ground,750,750,0,0,1,1,normal,normal,884,884,,,,,,,295,4.0,4,71.0,102.0,767.0,1014.0
+14,Summon,h01J,boss,4567,4567,0,0,1,1,medium,medium,5386,5386,,,,,,,295,30.0,4,333.0,366.0,1100.0,1380.0
+15,Demon,h01K,ground,1050,1050,0,0,1,1,small,small,1238,1238,,,,,,,295,4.0,4,75.0,110.0,1175.0,1490.0
+16,Bird,h01L,air,1300,1300,0,0,1,1,none,none,701,701,,,,,,,250,6.0,5,97.0,134.0,1272.0,1624.0
+17,Raider,h01M,ground,1050,1050,0,0,1,1,small,small,1238,1238,Extreme Raider,Extreme Raider,1350,4940,1,1,295,5.0,5,89.0,128.0,1361.0,1752.0
+18,Razormane,h01P,ground,1200,1200,0,0,1,1,none,none,647,647,Extreme Razormane,Extreme Razormane,1440,5260,1,1,300,5.0,5,91.0,132.0,1452.0,1884.0
+19,Water,h01Q,ground,1500,1500,0,0,1,1,hero,hero,1769,1769,Extreme Water,Extreme Water,2040,7460,1,1,300,5.0,5,93.0,136.0,1545.0,2020.0
+20,Tamed Bird,h01R,air,4200,4200,0,0,1,1,none,none,2264,2264,,Extreme Tamed Bird,,10600,,1,280,7.0,6,115.0,160.0,1660.0,2180.0
+21,Summon,h01S,boss,23456,23456,0,0,2,2,heavy,heavy,29320,29320,Summon,Summon,23456,66000,2,2,315,60.0,6,647.0,694.0,2307.0,2874.0
+22,Mine Cart,h01T,ground,1950,1950,0,0,2,2,fort,fort,2438,2438,Extreme Mine Cart,Extreme Mine Cart,2700,9870,2,2,315,6.0,6,109.0,158.0,2416.0,3032.0
+23,Dead Miner,h01U,ground,2250,2250,0,0,2,2,small,small,2812,2812,Extreme Dead Miner,Extreme Dead Miner,3300,12100,2,2,315,6.0,6,111.0,162.0,2527.0,3194.0
+24,Ghost Bird,h01X,air,8800,8800,0,0,1,1,none,none,4744,4744,,Extreme Ghost Bird,,24800,,1,280,8.0,7,133.0,186.0,2660.0,3380.0
+25,Mine Disease,h01Y,ground,3000,3000,0,0,2,2,small,small,3750,3750,Extreme Mine Disease,Extreme Mine Disease,4050,14800,2,2,335,7.0,7,125.0,180.0,2785.0,3560.0
+26,Wild Pig,h01Z,ground,3750,3750,0,0,2,2,fort,fort,4688,4688,Extreme Sb,Extreme Sb,5250,19200,2,2,340,7.0,7,127.0,184.0,2912.0,3744.0
+27,Kitty,h020,ground,3750,3750,0,0,2,2,hero,hero,4688,4688,Extreme Kitty,Extreme Kitty,6000,21900,2,2,340,7.0,7,129.0,188.0,3041.0,3932.0
+28,Summon Air,h021,boss,22000,22000,0,0,10,10,none,none,18606,18606,,Extreme Summon Air,,61900,,10,275,40.0,8,461.0,522.0,3502.0,4454.0
+29,Turtle,h022,ground,5250,5250,0,0,2,2,heavy,heavy,6562,6562,Extreme Turtle,Extreme Turtle,7500,27400,2,2,345,8.0,8,143.0,206.0,3645.0,4660.0
+30,Orge Lord,h023,ground,5250,5250,0,0,3,3,fort,fort,6956,6956,Extreme Orge Lord,Extreme Orge Lord,9000,32900,3,3,350,8.0,8,145.0,210.0,3790.0,4870.0
+31,Blue Panda,h024,ground,6000,3780,0,0,3,4,medium,medium,7950,5292,Extreme Red Panda,Extreme Red Panda,9720,17100,3,4,350,8.0,8,147.0,214.0,3937.0,5084.0
+32,Black Dragon,h025,air,38000,3430,0,0,2,6,none,none,21714,2430,,Extreme Black Dragon,,32000,,6,320,10.0,9,169.0,238.0,4106.0,5322.0
+33,Warlock Orc,h026,ground,7500,4660,0,0,3,7,small,small,9938,7572,Extreme Warlock Orc,Extreme Warlock Orc,11250,23200,3,7,355,9.0,9,161.0,232.0,4267.0,5554.0
+34,Succubus,h028,ground,7800,5350,0,0,3,8,normal,normal,10335,9095,Extreme Succubus,Extreme Succubus,12750,27400,3,8,355,9.0,9,163.0,236.0,4430.0,5790.0
+35,Summon,h02A,boss,234567,11400,0,0,40,10,hero,hero,961725,21090,Summon,Summon,234567,61100,40,10,355,90.0,9,975.0,1050.0,5405.0,6840.0
+36,Red Dragon,h02B,air,66000,10900,0,0,2,11,none,none,37714,9592,,Extreme Red Dragon,,45000,,11,320,11.0,10,187.0,264.0,5592.0,7104.0
+37,Tauren,h02C,ground,10500,14700,0,0,3,12,normal,normal,13912,29400,Extreme Tauren,Extreme Tauren,16500,81100,3,12,360,10.0,10,179.0,258.0,5771.0,7362.0
+38,Tauren Chief,h02D,ground,12000,16100,0,0,3,14,small,small,15900,34615,Extreme Tauren Chief,Extreme Tauren Chief,18000,92500,3,14,365,10.0,10,181.0,262.0,5952.0,7624.0
+39,Prisoner,h02E,ground,13500,18400,0,0,3,15,heavy,heavy,17888,40940,Extreme Prisoner,Extreme Prisoner,18000,108700,3,15,365,10.0,10,183.0,266.0,6135.0,7890.0
+40,Spirit Bird,h02F,air,150000,17300,0,0,2,17,none,none,85714,18783,,Extreme Spirit Bird,,81500,,17,330,12.0,11,205.0,290.0,6340.0,8180.0
+41,Kon,h02G,ground,30000,23700,0,0,7,18,fort,fort,48750,58065,Extreme Kon,Extreme Kon,30000,138300,10,21,380,20.0,11,287.0,374.0,6627.0,8554.0
+42,Summon,h02H,boss,456789,49900,0,0,100,19,small,small,3928385,125998,Summon,Summon,456789,318400,100,19,410,120.0,16,1289.0,1378.0,7916.0,9932.0
+43,NecroGem,h04C,ground,60000,55700,0,0,15,21,normal,normal,133500,148998,Extreme Mingo,Extreme Mingo,40000,406000,10,16,400,30.0,16,391.0,482.0,8307.0,10414.0
+44,Wisp,h04I,air,420000,59000,0,0,20,22,none,none,499200,74171,,Extreme Wisp,,295600,,22,370,20.0,16,293.0,386.0,8600.0,10800.0
+45,Scorpion,h04D,ground,90000,82600,0,0,15,23,small,small,200250,233345,Extreme Tiger Bear,Extreme Tiger Bear,60000,622000,10,18,400,40.0,18,495.0,590.0,9095.0,11390.0
+46,MaulMorl,h04E,ground,120000,103200,0,0,15,25,medium,medium,267000,307020,Extreme Jax,Extreme Jax,120000,701200,15,25,400,50.0,18,597.0,694.0,9692.0,12084.0
+47,PitBoss,h04F,ground,200000,138000,0,0,15,26,heavy,heavy,445000,420900,Extreme Pickled Lobster,Extreme Pickled Lobster,200000,947400,15,26,400,60.0,18,699.0,798.0,10391.0,12882.0
+48,Phoenix,h04J,air,799997,156400,299997,0,50,27,none,none,1773708,223429,,Extreme Phoenix,,636000,,27,380,50.0,20,601.0,702.0,10992.0,13584.0
+49,Summon,h04G,boss,1099994,345900,599994,0,150,29,divine,fort,14490588,1132822,Summon,Summon,1099994,2196500,150,29,500,150.0,20,1603.0,1706.0,12595.0,15290.0
+50,MadMiner,h04H,ground,1099994,378400,599994,0,350,30,divine,fort,32090492,1267640,Extreme BRYVX,Extreme BRYVX,1099994,2359100,350,30,522,100.0,20,1105.0,1210.0,13700.0,16500.0
+51,Doom Guard,h0B0,ground,,434500,,0,,31,,fort,,1488162,,Extreme Doom Guard,,2742700,,31,480,61.0,20,,824.0,,17324.0
+52,Frost Wyrm,h0B2,air,,405400,,0,,32,,none,,648640,,Extreme Frost Wyrm,,1354400,,32,380,61.0,20,,828.0,,18152.0
+53,Mountain Giant,h0B4,ground,,522200,,0,,33,,fort,,1866865,,Extreme Mountain Giant,,3372500,,33,480,66.0,20,,882.0,,19034.0
+54,Crypt Lord,h0B6,ground,,572800,,0,,34,,fort,,2090720,,Extreme Crypt Lord,,3738600,,34,480,66.0,20,,886.0,,19920.0
+55,Dread Lord,h0B8,ground,,626900,,0,,35,,fort,,2335202,,Extreme Dread Lord,,4132300,,35,480,71.0,20,,940.0,,20860.0
+56,Summon Azure Dragon,h0BA,boss,,876000,,0,,36,,none,,1521737,,Summon Azure Dragon,,1905800,,36,360,151.0,25,,1744.0,,22604.0
+57,Lich King,h0BC,ground,,792400,,0,,37,,fort,,3070550,,Extreme Lich King,,5320200,,37,480,76.0,20,,998.0,,23602.0
+58,Demon Hunter,h0BE,ground,,865200,,0,,38,,fort,,3417540,,Extreme Demon Hunter,,5858700,,38,480,76.0,20,,1002.0,,24604.0
+59,Fallen Paladin,h0BG,ground,,943000,,0,,39,,fort,,3795575,,Extreme Fallen Paladin,,6437700,,39,480,81.0,20,,1056.0,,25660.0
+60,Chimaera,h0BI,air,,874700,,0,,40,,none,,1639438,,Extreme Chimaera,,2360800,,40,380,81.0,20,,1060.0,,26720.0
+61,Mountain King,h0BK,ground,,1121100,,0,,41,,fort,,4680592,,Extreme Mountain King,,7769800,,41,480,86.0,20,,1114.0,,27834.0
+62,Blademaster,h0BM,ground,,1222600,,0,,42,,fort,,5196050,,Extreme Blademaster,,8533100,,42,480,86.0,20,,1118.0,,28952.0
+63,Summon,h0BO,boss,,1996900,,0,,43,,fort,,8636592,,Summon,,14030800,,43,450,201.0,25,,2272.0,,31224.0
+64,Green Dragon,h0BQ,air,,1294400,,0,,44,,none,,2603593,,Extreme Green Dragon,,2992500,,44,380,91.0,20,,1176.0,,32400.0
+65,Arch Pit Lord,h0BS,ground,,1653500,,0,,45,,fort,,7399412,,Extreme Arch Pit Lord,,11765500,,45,480,101.0,25,,1280.0,,33680.0

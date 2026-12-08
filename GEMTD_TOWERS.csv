@@ -1,0 +1,119 @@
+﻿id,name,tier,v7.9_cost,v7.9_path,v7.9_dmg,v7.9_cd,v7.9_crit,v7.9_dps,v7.9_aura,v8.7_cost,v8.7_path,v8.7_dmg,v8.7_cd,v8.7_crit,v8.7_dps,v8.7_aura,range,attack,targets,v8.7_slate_pct_hp_per_s,v8.7_tooltip
+h004,Chipped Amethyst,T1 Chipped,0,0,9–10,0.8,,12,,0,0,9–10,0.8,,12,,1000,pierce,AIR only,,
+h03T,Chipped Aquamarine,T1 Chipped,0,0,6–7,0.5,,13,,0,0,6–7,0.5,,13,,350,magic,air+ground,,
+h000,Chipped Diamond,T1 Chipped,0,0,7–8,0.8,25%×2,12,,0,0,7–8,0.8,25%×2,12,,700,normal,ground only,,
+h002,Chipped Emerald,T1 Chipped,0,0,6–7,0.8,,8,,0,0,6–7,0.8,,8,,400,siege,air+ground,,
+h003,Chipped Opal,T1 Chipped,0,0,6,0.8,,7,,0,0,6,0.8,,7,,700,magic,air+ground,,
+h005,Chipped Ruby,T1 Chipped,0,0,6,0.1,,60,,0,0,6,0.1,,60,,800,hero,air+ground,,
+h001,Chipped Sapphire,T1 Chipped,0,0,7–8,0.8,,9,,0,0,7–8,0.8,,9,,600,spells,air+ground,,
+e000,Chipped Topaz,T1 Chipped,0,0,11,0.8,,14,,0,0,11,0.8,,14,,400,chaos,air+ground,,
+h007,Flawed Amethyst,T1 Flawed,0,0,19–22,1.0,,20,,0,0,19–22,1.0,,20,,1200,pierce,AIR only,,
+h03S,Flawed Aquamarine,T1 Flawed,0,0,14–15,0.5,,29,,0,0,14–15,0.5,,29,,400,magic,air+ground,,
+h008,Flawed Diamond,T1 Flawed,0,0,12–14,1.0,25%×2,16,,0,0,12–14,1.0,25%×2,16,,700,normal,ground only,,
+h009,Flawed Emerald,T1 Flawed,0,0,14–15,1.0,,14,,0,0,14–15,1.0,,14,,700,siege,air+ground,,
+h00A,Flawed Opal,T1 Flawed,0,0,14,1.0,,14,,0,0,14,1.0,,14,,700,magic,air+ground,,
+h00C,Flawed Ruby,T1 Flawed,0,0,15–17,1.0,,16,,0,0,15–17,1.0,,16,,800,hero,air+ground,,
+h00B,Flawed Sapphire,T1 Flawed,0,0,14–15,1.0,,14,,0,0,14–15,1.0,,14,,750,spells,air+ground,,
+e001,Flawed Topaz,T1 Flawed,0,0,22,1.0,,22,,0,0,22,1.0,,22,,500,chaos,air+ground,,
+h00H,Amethyst,T1 Normal,0,0,32–34,1.0,,33,,0,0,32–34,1.0,,33,,1600,pierce,AIR only,,
+h03R,Aquamarine,T1 Normal,0,0,22–24,0.5,,46,,0,0,22–24,0.5,,46,,500,magic,air+ground,,
+h00I,Diamond,T1 Normal,0,0,21–24,1.0,25%×2,28,,0,0,21–24,1.0,25%×2,28,,1000,normal,ground only,,
+h00J,Emerald,T1 Normal,0,0,21–26,1.0,,24,,0,0,21–26,1.0,,24,,600,siege,air+ground,,
+h00K,Opal,T1 Normal,0,0,22,1.0,,22,,0,0,22,1.0,,22,,800,magic,air+ground,,
+h00M,Ruby,T1 Normal,0,0,25–28,1.0,,26,,0,0,25–28,1.0,,26,,800,hero,air+ground,,
+h00L,Sapphire,T1 Normal,0,0,21–24,1.0,,22,,0,0,21–24,1.0,,22,,800,spells,air+ground,,
+e002,Topaz,T1 Normal,0,0,33,1.0,,33,,0,0,33,1.0,,33,,500,chaos,air+ground,,
+h00N,Flawless Amethyst,T2 Flawless,0,0,46–51,1.0,,48,,0,0,46–51,1.0,,48,,1350,pierce,AIR only,,
+h03U,Flawless Aquamarine,T2 Flawless,0,0,31–34,0.5,,65,,0,0,31–34,0.5,,65,,600,magic,air+ground,,
+h00O,Flawless Diamond,T2 Flawless,0,0,31–34,1.0,25%×2,41,,0,0,31–34,1.0,25%×2,41,,700,normal,ground only,,
+h00S,Flawless Emerald,T2 Flawless,0,0,32–35,1.0,,34,,0,0,32–35,1.0,,34,,700,siege,air+ground,,
+h00P,Flawless Opal,T2 Flawless,0,0,33,1.0,,33,,0,0,33,1.0,,33,,900,magic,air+ground,,
+h00R,Flawless Ruby,T2 Flawless,0,0,36–40,1.0,,38,,0,0,36–40,1.0,,38,,800,hero,air+ground,,
+h00Q,Flawless Sapphire,T2 Flawless,0,0,33–37,1.0,,35,,0,0,33–37,1.0,,35,,800,spells,air+ground,,
+e003,Flawless Topaz,T2 Flawless,0,0,44,1.0,,44,,0,0,44,1.0,,44,,500,chaos,air+ground,,
+h00V,Perfect Amethyst,T2 Perfect,0,0,66–76,1.0,,71,,0,0,66–76,1.0,,71,,1200,pierce,AIR only,,
+h03V,Perfect Aquamarine,T2 Perfect,0,0,50–64,0.5,,114,,0,0,50–64,0.5,,114,,700,magic,air+ground,,
+h00Y,Perfect Diamond,T2 Perfect,0,0,55–59,1.0,25%×2,71,,0,0,55–59,1.0,25%×2,71,,1000,normal,ground only,,
+h00U,Perfect Emerald,T2 Perfect,0,0,55–62,1.0,,58,,0,0,55–62,1.0,,58,,800,siege,air+ground,,
+h00X,Perfect Opal,T2 Perfect,0,0,50,1.0,,50,,0,0,50,1.0,,50,,1000,magic,air+ground,,
+h00T,Perfect Ruby,T2 Perfect,0,0,55–64,1.0,,60,,0,0,55–64,1.0,,60,,1200,hero,air+ground,,
+h00W,Perfect Sapphire,T2 Perfect,0,0,55–65,1.0,,60,,0,0,55–65,1.0,,60,,1000,spells,air+ground,,
+e004,Perfect Topaz,T2 Perfect,0,0,66,1.0,,66,,0,0,66,1.0,,66,,600,chaos,air+ground,,
+h018,Jade,T3 Special,0,0,30–35,0.5,,65,,0,0,30–35,0.5,,65,,800,magic,air+ground,,
+h03X,Malachite,T3 Special,0,0,9,0.5,,18,,0,0,9,0.5,,18,,600,siege,air+ground,,
+h029,Red Crystal,T3 Special,0,0,50–75,0.8,,78,,0,0,50–75,0.8,,78,,1300,pierce,AIR only,,
+h01A,Silver,T3 Special,0,0,20–25,1.0,,22,,0,0,20–25,1.0,,22,,600,spells,air+ground,,
+h016,Star Ruby,T3 Special,0,0,38–43,1.0,,40,,0,0,38–43,1.0,,40,,800,normal,air+ground,,
+h02O,Sterling Silver,T3 Special,25,25,70,1.0,,70,,25,25,70,1.0,,70,,800,spells,air+ground,,Damage: 70 Cooldown: 1 second Abilities: Cold splash damage. Range: 800
+h03Y,Vivid Malachite,T3 Special,25,25,22,0.5,,44,,25,25,22,0.5,,44,,700,siege,air+ground,,Damage: 22 Cooldown: 0.5 Seconds Abilities: Attacks 4 targets within 800 range. Range: 700
+h02M,Star,T3 Special,30,30,60–65,1.0,,62,,30,30,60–65,1.0,,62,,800,normal,air+ground,,Abilities: 50 damage per second to units within 800 range.
+h02L,China Jade,T3 Special,45,45,50,0.5,,100,,45,45,50,0.5,,100,,800,magic,air+ground,,Damage: 50 Cooldown: 0.5 seconds Abilities: Slows targets 50% for 3 seconds. Range: 800
+h02J,Red Facet,T3 Special,50,50,100–150,0.8,,156,,50,50,100–150,0.8,,156,,1400,pierce,AIR only,,
+h015,Black Opal,T3 Special,100,100,75,1.0,,75,+20%,100,100,75,1.0,,75,+20%,800,magic,air+ground,,
+h01O,Blood Stone,T3 Special,100,100,200,1.5,,133,,100,100,200,1.5,,133,,700,hero,air+ground,,"From this gem, you can upgrade to Hell or Extreme."
+h01N,Dark Emerald,T3 Special,100,100,90–140,0.8,,144,,100,100,90–140,0.8,,144,,600,siege,air+ground,,
+h01B,Gold,T3 Special,100,100,160–190,1.0,25%×2,219,,100,100,160–190,1.0,25%×2,219,,800,pierce,air+ground,,
+h040,Paraiba Tourmaline,T3 Special,100,100,50,0.75,,67,,100,100,50,0.75,,67,,850,magic,air+ground,,
+h017,Pink Diamond,T3 Special,100,100,250–275,0.75,10%×5,490,,100,100,250–275,0.75,10%×5,490,,800,normal,ground only,,
+h019,Uranium 238,T3 Special,100,100,—,1.0,,0,,100,100,—,1.0,,0,,800,magic,ground only,,Primary defensive structure. Can learn the Magic Sentry ability. Attacks land and air units.
+h014,Yellow Sapphire,T3 Special,100,100,100,1.0,,100,,100,100,100,1.0,,100,,800,spells,air+ground,,
+h02Q,Rose Quartz Crystal,T3 Special,200,250,600,0.8,,750,,200,250,600,0.8,,750,,1500,pierce,AIR only,,Damage: 600 Cooldown: 0.8 seconds Abilities: -6 armor aura to air units. Attacks air and ground Range: 1500
+h02R,Star Yellow Sapphire,T3 Special,180,280,500,0.8,,625,+20%,180,280,500,0.8,,625,+20%,900,spells,air+ground,,Damage: 500 Cooldown: 0.8 seconds Abilities: 400 area of effect slows. Gives 20% Damage Aura to all towers within 1200 range.
+h02N,Uranium 235,T3 Special,190,290,200,1.0,,200,,190,290,200,1.0,,200,,900,magic,air+ground,,Add Gamma rays which will deal 200 damage per second to enemies within 900 range.
+h035,Lucky China Jade,T3 Special,250,295,90,0.35,5%×8,347,,250,295,90,0.35,5%×5,309,,900,magic,air+ground,,"Damage: 90 Cooldown: 0.35 seconds Abilities: Slows targets 50% for 4 seconds. Lucky charm Ability Range: 900 [Rebalanced] Avg dmg 90, ~309 DPS with crits."
+h02U,Ancient Blood Stone,T3 Special,200,300,900,0.8,10%×10,2137,+40%,200,300,371,0.8,10%×2,510,+20%,900,hero,air+ground,,"Damage: 371 Cooldown: 0.8 second Abilities: 10% chance to x10 damage. 10% chance to cast 350 damage per second Blood lightning. Max level gives 10% chance to deal x30 damage to all enemy. [Rebalanced] Avg dmg 371, ~510 DPS with crits."
+h03Z,Mighty Malachite,T3 Special,280,305,66,0.55,,120,,280,305,66,0.55,,120,,800,siege,air+ground,,Damage: 66 Cooldown: 0.55 Seconds Abilities: Attacks all targets within 800 range. Range: 800
+h033,Silver Knight,T3 Special,290,315,250,1.0,,250,,290,315,250,1.0,,250,,1000,spells,air+ground,,Damage: 250 Cooldown: 1 second Abilities: Cold splash damage. Range: 1000
+e006,Fire Star,T3 Special,290,320,200,0.5,,400,,290,320,200,0.5,,400,,600,hero,air+ground,,Damage: 200 Cooldown: 0.5 Seconds Abilities: Attacks all targets within 600 range. Range: 600
+h02V,Enchanted Emerald,T3 Special,225,325,350–400,0.7,10%×10 + 25%×8,1862,,225,325,350–400,0.7,10%×5 + 25%×5,1232,,700,siege,air+ground,,"Damage: 350-400 Cooldown: 0.7 seconds Abilities: 12.5% chance to stun for 1.5 seconds. 10% chance to do 5x damage. Range: 700 [Rebalanced] Avg dmg 375, ~1,232 DPS with crits."
+h02K,Mystic Black Opal,T3 Special,275,375,170,1.0,,170,+40%,275,375,170,1.0,,170,+25%,1000,magic,air+ground,,"Damage: 170 Cooldown: 1 seconds Abilities: 25% damage aura with 1200 range. Range: 1000 [Rebalanced] Avg dmg 170, ~170 DPS with crits."
+h041,Paraiba Tourmaline Facet,T3 Special,275,375,600,0.75,,800,,275,375,600,0.75,,800,,900,magic,air+ground,,Damage: 600 Cooldown: 0.75 seconds Abilities: -4 armor aura to ground units. 20% cast 250 damage frost nova.
+h02P,Great Pink Diamond,T3 Special,300,400,"2,000",0.65,15%×20,11846,,300,400,443,0.65,15%×5.1,1101,,1000,normal,ground only,,"Damage: 443 Cooldown: 0.65 seconds Abilities: 15% chance to do 5.1x damage. Ground units only. Range: 1000 [Rebalanced] Avg dmg 443, ~1,101 DPS with crits."
+h02W,Egyptian Gold,T3 Special,400,500,500,0.75,30%×2,867,,400,500,500,0.75,30%×2.5,967,,800,pierce,air+ground,,"Damage: 500 Cooldown: 0.75 seconds Abilities: 30% chance to do 2.5x damage. Desolates 8 armor. Range: 800 [Rebalanced] Avg dmg 500, ~967 DPS with crits."
+h052,Ultimate Sapphire I,T3 Special,3000,3280,600,0.8,50%×25,9750,+100%,415,695,720,0.8,30%×5,1980,+25%,1200,spells,air+ground,,"Damage: 720 Cooldown: 0.8 seconds Abilities: 400 area of effect slows. Gives 25% Damage Aura to all towers within 1200 range. 30% chance to do 5x damage. [Rebalanced] Avg dmg 720, ~1,980 DPS with crits."
+h059,BIG Opal,T3 Special,1000,1375,300,0.6,10%×20,1450,+100%,330,705,781,0.6,10%×5,1822,+30%,1200,magic,air+ground,,"Damage: 781 with Abilities: 30% damage aura with 1200 range. 10% chance to do 5x damage. [Rebalanced] Avg dmg 781, ~1,822 DPS with crits."
+h056,Dimas Barbosa,T3 Special,1000,1375,700,0.5,40%×10,6440,,330,705,690,0.5,30%×5,3036,,1000,magic,air+ground,,"Damage: 690 Cooldown: 0.50 seconds Abilities: -6 armor aura to ground units. 20% cast 350 damage frost nova within 30% to 5x damage. [Rebalanced] Avg dmg 690, ~3,036 DPS with crits."
+h05D,Egyptian Diamond,T3 Special,2000,2500,500,0.75,50%×25 + 30%×2,8767,,495,995,"1,313",0.75,32%×5 + 30%×2,4349,,800,pierce,air+ground,,"Damage: 1313 Cooldown: 0.75 seconds Abilities: 32% chance to do 5x damage. Desolates 8 armor. Buff 60% attack speed from Great Opal, Great Aquamarine. [Rebalanced] Avg dmg 1,313, ~4,349 DPS with crits."
+h04X,Ultimate Sapphire II,T3 Special,3000,6280,600,0.8,50%×50,19125,+200%,415,1110,"1,151",0.8,33%×5.3,3480,+35%,1200,spells,air+ground,,"Damage: 1151 Cooldown: 0.8 seconds Abilities: 400 area of effect slows. Gives 35% Damage Aura to all towers within 1200 range. 33% chance to do 5.3x damage. [Rebalanced] Avg dmg 1,151, ~3,480 DPS with crits."
+h053,Ultimate Sapphire III,T3 Special,3000,9280,700,0.8,50%×120,52937,+300%,415,1525,"1,547",0.8,35%×5.5,4979,+40%,1200,spells,air+ground,,"Damage: 1547 Cooldown: 0.8 seconds Abilities: 400 area of effect slows. Gives 40% Damage Aura to all towers within 1200 range. 35% chance to do 5.5x damage. [Rebalanced] Avg dmg 1,547, ~4,979 DPS with crits."
+h04Z,Atomic,T3 Special,12000,12290,666,0.5,50%×500,333666,,1240,1530,783,0.2,30%×5,8613,,900,chaos,air+ground,,"Damage: 783 Cooldown: 0.20 seconds Abilities: MAX: attacks up to 10 targets within 900 range at the same time. Slows enemies within 500 range by 75%. 30% chance to do 5x damage. [Rebalanced] Avg dmg 783, ~8,613 DPS with crits."
+h054,Ultimate Sapphire IV,T3 Special,6000,15280,700,0.8,50%×200,87937,+400%,495,2020,"2,042",0.8,36%×5.6,6779,+50%,1200,spells,air+ground,,"Damage: 2042 Cooldown: 0.8 seconds Abilities: 400 area of effect slows. Gives 50% Damage Aura to all towers within 1200 range. 36% chance to do 5.6x damage. [Rebalanced] Avg dmg 2,042, ~6,779 DPS with crits."
+h05G,Serendibite,T3 Special,8000,10500,"7,000",1.5,44%×55,115547,+200% + +100% + +100%,1030,2025,"5,016",1.5,35%×5.5,8611,+50%,1200,pierce,air+ground,,"Terrible Damage and increases 50% damage to all gem within 1200 range. 35% chance to do 5.5x damage. Desolates 8 armor. Buff 60% attack speed from Great Opal, Great Aquamarine. [Rebalanced] Avg dmg 5,016, ~8,611 DPS with crits."
+h055,Ultimate Sapphire V,T3 Special,6000,21280,800,0.8,60%×350,210400,+500%,495,2515,"2,431",0.8,38%×5.8,8581,+55%,1200,spells,air+ground,,"Damage: 2431 Cooldown: 0.8 seconds Abilities: 400 area of effect slows. Gives 55% Damage Aura to all towers within 1200 range. 38% chance to do 5.8x damage. [Rebalanced] Avg dmg 2,431, ~8,581 DPS with crits."
+h057,Ultimate MAX,T3 Special,6000,27280,"8,000",0.8,60%×60,364000,+600%,495,3010,"2,768",0.8,40%×6,10380,+60%,1200,spells,air+ground,,"Damage: 2768 Cooldown: 0.8 seconds Abilities: Effect slows + 20% attack speed to all gems. Gives 60% Damage Aura to all towers within 1200 range. 40% chance to do 6x damage. [Rebalanced] Avg dmg 2,768, ~10,380 DPS with crits."
+h031,Great Diamond,T4 Great,1000,1000,700,1.0,25%×5,1400,,330,330,"1,050",1.0,25%×5,2100,,1000,chaos,air+ground,,"[Rebalanced] Avg dmg 1,050, ~2,100 DPS with crits."
+h032,Great Emerald,T4 Great,1000,1000,500,1.0,10%×10,950,,330,330,"1,500",1.0,10%×5,2100,,1000,siege,air+ground,,
+h02Y,Great Ruby,T4 Great,1000,1000,300,0.6,10%×10,950,+20%,330,330,540,0.6,10%×5,1260,+20%,1000,hero,air+ground,,"Damage: 540 Abilities: Any enemy within 1000 range, Great Ruby can attack 3 targets every half second. [Rebalanced] Avg dmg 540, ~1,260 DPS with crits."
+h02Z,Great Sapphire,T4 Great,1000,1000,500,1.0,10%×10,950,,330,330,"1,500",1.0,10%×5,2100,,1000,spells,air+ground,,"[Rebalanced] Avg dmg 1,500, ~2,100 DPS with crits."
+e005,Great Topaz,T4 Great,1000,1000,300,0.6,10%×10,950,,330,330,900,0.6,10%×5,2100,,1200,chaos,air+ground,,
+h02X,Great Amethyst,T4 Great,1000,1250,800,1.0,,800,,330,580,"2,725",1.0,,2725,,1000,pierce,air+ground,,"Damage: 2725 Abilities: The Great Amethyst destroy -6 armor of all enemy within 1000 range. [Rebalanced] Avg dmg 2,725, ~2,725 DPS with crits."
+h03W,Great Aquamarine,T4 Great,1000,1305,500,0.4,10%×10,2375,+30%,330,635,491,0.4,10%×5,1718,+25%,600,magic,air+ground,,"Damage: 491 Abilities: The Great Aquamarine gives 10% speed and 25% damage for all gem within 600 range. [Rebalanced] Avg dmg 491, ~1,718 DPS with crits."
+h030,Great Opal,T4 Great,1000,1305,600,1.0,,600,,330,635,"2,863",1.0,,2863,,1000,magic,air+ground,,"Damage: 2863 Abilities: Gives 50% Speed Aura to all towers within 1500 range. [Rebalanced] Avg dmg 2,863, ~2,863 DPS with crits."
+h04A,Stone of Life,T5 Yellow (top),1000,1295,900,1.0,10%×10,1710,,330,625,"1,998",1.0,10%×5.2,2837,,900,spells,air+ground,,"Damage: 1998 Abilities: 10% chance to x10 damage to enemy within 900 range, Stone of Life can attack 3 targets every second. [Rebalanced] Avg dmg 1,998, ~2,837 DPS with crits."
+h04T,Extreme,T5 Yellow (top),2000,2400,"1,000",0.1,30%×6 + 10%×10,32500,,495,895,161,0.1,30%×5.2 + 10%×5,4089,,1000,pierce,air+ground,,"Damage: 161 and gives 20% attack speed to all gem. [Rebalanced] Avg dmg 161, ~4,089 DPS with crits."
+n00H,Professional King,T5 Yellow (top),4000,4400,"3,000",0.22,15%×15 + 10%×10,52705,+100%,660,990,320,0.22,18%×5.3 + 10%×5,3057,+50%,1200,spells,air+ground,,"Damage: 320 Abilities: 50% damage aura with 1200 range. [Rebalanced] Avg dmg 320, ~3,057 DPS with crits."
+h058,Galaxy,T5 Yellow (top),7000,7325,"7,000",1.5,44%×44,92960,+200%,990,1315,"2,682",1.5,30%×5.4,4148,+50%,1200,siege,air+ground,,"Damage: 2682 Abilities: Galaxy gives 20% attack speed within 1200 range and 30% chance to do 5.4x damage. [Rebalanced] Avg dmg 2,682, ~4,148 DPS with crits."
+hatw,Aura,T5 Yellow (top),5000,6250,—,1.0,,0,+100% + +100%,825,1405,—,1.0,,0,+35% + +35%,800,pierce,air+ground,,Abilities: Aura within 800 range destroy -6 armor of all enemy and gives 60% attack speed and 70% damage by Control and 70% damage by Stone to all towers.
+h04W,Legend,T5 Yellow (top),4000,6400,"6,000",1.5,50%×60,122000,+100%,660,1555,"2,934",1.5,33%×5.5,4861,+50%,1200,hero,air+ground,,"Legend 33% Chance to do 5.5x damage and increases 50% damage to all gem. [Rebalanced] Avg dmg 2,934, ~4,861 DPS with crits."
+h050,Aura level 2,T5 Yellow (top),5000,11250,—,0.9,,0,+300% + +300%,825,2230,—,0.9,,0,+50% + +50%,700,pierce,air+ground,,Abilities: Aura within 800 range destroy -6 armor of all enemy and gives 60% attack speed and 100% damage by Control and 100% damage by Stone to all towers.
+h05B,Universe,T5 Yellow (top),7000,14325,"8,000",0,10%×100,0,+200%,990,2305,"5,063",1.5,33%×5.7,8610,+55%,1200,siege,air+ground,,"Abilities: Universe gives 20% attack speed within 1200 range and 55% damage to all gems. 33% Chance to do 5.7x damage [Rebalanced] Avg dmg 5,063, ~8,610 DPS with crits."
+h05C,Secret gem,T5 Yellow (top),8000,14400,"7,000",3.0,35%×350,287350,+100%,1030,2585,"9,468",3.0,36%×5.8,8610,+55%,1400,chaos,air+ground,,"Abilities: Secret gem gives 20% attack speed and increase 55% damage within 1200 range and 36% to 5.8x damage. [Rebalanced] Avg dmg 9,468, ~8,610 DPS with crits."
+h051,Aura Max,T5 Yellow (top),5000,16250,"5,000",1.0,50%×55,140000,+300% + +300%,825,3055,"4,834",1.0,30%×5,10635,+55% + +50%,1000,pierce,air+ground,,"Damage: 4834 Abilities: Aura within 1600 range gives 60% attack speed and 105% damage by Control and 105% damage by Stone to all towers. 50% with 55x damage. [Rebalanced] Avg dmg 4,834, ~10,635 DPS with crits."
+h04V,Helltaker,T6 Red (god),1000,1295,"1,000",0,,0,+100%,330,625,"1,000",0,8%×5.2,0,+25%,1200,siege,air+ground,,"From Helltaker, you can upgrades to God Gem or Pro Gem."
+h05E,Bloody Sovereign's Orb,T6 Red (god),5000,5300,"2,000",0.8,50%×50,63750,+200%,1030,1330,"3,131",0.8,30%×5,8610,+50%,900,hero,air+ground,,"Damage: 3131 Cooldown: 0.8 seconds Abilities: Sovereign's Orb 30% Chance to do 5x damage and increases 50% damage to all gem within 1200 range. [Rebalanced] Avg dmg 3,131, ~8,610 DPS with crits."
+h05A,Master Opal,T6 Red (god),8000,9375,"7,000",1.5,60%×68,192267,+200%,1030,1735,"3,557",1.5,30%×5.5,5573,+50%,1200,magic,air+ground,,"Terrible Damage and increases 50% damage to all gem within 1200 range. [Rebalanced] Avg dmg 3,557, ~5,573 DPS with crits."
+h04S,Infinity Stone,T6 Red (god),10000,11375,"7,000",1.5,60%×90,253867,,1155,1860,"6,059",1.5,33%×5.5,10038,,1200,magic,air+ground,,"Abilities: -6 armor aura to ground units. 20% cast 350 damage frost nova within 33% to 5.5x damage. [Rebalanced] Avg dmg 6,059, ~10,038 DPS with crits."
+h04Y,GOD Shadow,T6 Red (god),6000,10400,"7,000",1.5,66%×77,238747,+200%,1030,2020,"5,426",1.5,30%×5.6,8609,+55%,1200,spells,air+ground,,"Terrible Damage and increases 55% damage to all gem within 1200 range. [Rebalanced] Avg dmg 5,426, ~8,609 DPS with crits."
+h05F,Hero Opal,T6 Red (god),8000,17375,"8,000",1.5,66%×88,311573,+400%,1030,2765,"5,343",1.5,33%×5.9,9322,+55%,1200,magic,air+ground,,"Terrible Damage and increases 55% damage to all gem within 1200 range. 33% Chance to do 5.9x damage [Rebalanced] Avg dmg 5,343, ~9,322 DPS with crits."
+n000,Air Slate,Slate,0,0,40,0.5,,80,,0,0,40,0.5,,80,,130,normal,ground only,,
+n003,Ancient Slate,Slate,0,0,2,0.05,,40,,0,0,2,0.05,,40,,130,normal,air+ground,,
+n00C,Damage Slate,Slate,0,0,—,0.05,,0,,0,0,—,0.05,,0,,600,normal,ground only,,
+n00A,Elder Slate,Slate,0,0,200,0.33,,606,,0,0,200,0.33,,606,,390,spells,air+ground,,
+n002,Hold Slate,Slate,0,0,—,0.05,,0,,0,0,—,0.05,,0,,115,chaos,ground only,,
+n004,Opal Vein Slate,Slate,0,0,99,0.5,,198,,0,0,99,0.5,,198,,130,magic,air+ground,,
+n008,Poison Slate,Slate,0,0,100,0.05,,2000,,0,0,100,0.05,,2000,,300,siege,air+ground,,
+n00E,Range Slate,Slate,0,0,60,0.5,,120,,0,0,60,0.5,,120,,600,hero,air+ground,,
+n001,Slow Slate,Slate,0,0,100,0.5,,200,,0,0,100,0.5,,200,,150,normal,ground only,,
+n009,Spell Slate,Slate,0,0,99,0.5,,198,,0,0,99,0.5,,198,,300,magic,air+ground,,
+n00F,Viper Slate,Slate,0,0,120,0.5,,240,+20…200%,0,0,120,0.5,,240,+5…50%,800,hero,air+ground,,
+n005,Wraith Slate,Slate,0,0,300,0.3,,1000,,0,0,300,0.3,,1000,,200,hero,air+ground,,

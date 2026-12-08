@@ -1,0 +1,119 @@
+﻿id,name,tier,old_cost,new_cost,old_path,new_path,old_avg_dmg,new_avg_dmg,cd,old_crit,new_crit,old_eff_dps,new_eff_dps,old_aura,new_aura,dps_per_1k,note
+hatw,Aura,T5 Yellow (top),5000,825,6250,1405,1,1,1.0,,,0,0,+100% + +100%,+35% + +35%,,
+h000,Chipped Diamond,T1 Chipped,0,0,0,0,8,8,0.8,25%x2,25%x2,12,12,,,,
+e000,Chipped Topaz,T1 Chipped,0,0,0,0,11,11,0.8,,,14,14,,,,
+h001,Chipped Sapphire,T1 Chipped,0,0,0,0,8,8,0.8,,,9,9,,,,
+h002,Chipped Emerald,T1 Chipped,0,0,0,0,6,6,0.8,,,8,8,,,,
+h003,Chipped Opal,T1 Chipped,0,0,0,0,6,6,0.8,,,7,7,,,,
+h004,Chipped Amethyst,T1 Chipped,0,0,0,0,10,10,0.8,,,12,12,,,,
+h005,Chipped Ruby,T1 Chipped,0,0,0,0,6,6,0.1,,,60,60,,,,
+h007,Flawed Amethyst,T1 Flawed,0,0,0,0,20,20,1.0,,,20,20,,,,
+h008,Flawed Diamond,T1 Flawed,0,0,0,0,13,13,1.0,25%x2,25%x2,16,16,,,,
+h009,Flawed Emerald,T1 Flawed,0,0,0,0,14,14,1.0,,,14,14,,,,
+h00A,Flawed Opal,T1 Flawed,0,0,0,0,14,14,1.0,,,14,14,,,,
+h00B,Flawed Sapphire,T1 Flawed,0,0,0,0,14,14,1.0,,,14,14,,,,
+h00C,Flawed Ruby,T1 Flawed,0,0,0,0,16,16,1.0,,,16,16,,,,
+e001,Flawed Topaz,T1 Flawed,0,0,0,0,22,22,1.0,,,22,22,,,,
+h00H,Amethyst,T1 Normal,0,0,0,0,33,33,1.0,,,33,33,,,,
+h00I,Diamond,T1 Normal,0,0,0,0,22,22,1.0,25%x2,25%x2,28,28,,,,
+h00J,Emerald,T1 Normal,0,0,0,0,24,24,1.0,,,24,24,,,,
+h00K,Opal,T1 Normal,0,0,0,0,22,22,1.0,,,22,22,,,,
+h00L,Sapphire,T1 Normal,0,0,0,0,22,22,1.0,,,22,22,,,,
+h00M,Ruby,T1 Normal,0,0,0,0,26,26,1.0,,,26,26,,,,
+e002,Topaz,T1 Normal,0,0,0,0,33,33,1.0,,,33,33,,,,
+h00N,Flawless Amethyst,T2 Flawless,0,0,0,0,48,48,1.0,,,48,48,,,,
+h00O,Flawless Diamond,T2 Flawless,0,0,0,0,32,32,1.0,25%x2,25%x2,41,41,,,,
+h00P,Flawless Opal,T2 Flawless,0,0,0,0,33,33,1.0,,,33,33,,,,
+h00Q,Flawless Sapphire,T2 Flawless,0,0,0,0,35,35,1.0,,,35,35,,,,
+e003,Flawless Topaz,T2 Flawless,0,0,0,0,44,44,1.0,,,44,44,,,,
+h00R,Flawless Ruby,T2 Flawless,0,0,0,0,38,38,1.0,,,38,38,,,,
+h00S,Flawless Emerald,T2 Flawless,0,0,0,0,34,34,1.0,,,34,34,,,,
+e004,Perfect Topaz,T2 Perfect,0,0,0,0,66,66,1.0,,,66,66,,,,
+h00T,Perfect Ruby,T2 Perfect,0,0,0,0,60,60,1.0,,,60,60,,,,
+h00U,Perfect Emerald,T2 Perfect,0,0,0,0,58,58,1.0,,,58,58,,,,
+h00V,Perfect Amethyst,T2 Perfect,0,0,0,0,71,71,1.0,,,71,71,,,,
+h00W,Perfect Sapphire,T2 Perfect,0,0,0,0,60,60,1.0,,,60,60,,,,
+h00X,Perfect Opal,T2 Perfect,0,0,0,0,50,50,1.0,,,50,50,,,,
+h00Y,Perfect Diamond,T2 Perfect,0,0,0,0,57,57,1.0,25%x2,25%x2,71,71,,,,
+h014,Yellow Sapphire,T3 Special,100,100,100,100,100,100,1.0,,,100,100,,,1000,
+h015,Black Opal,T3 Special,100,100,100,100,75,75,1.0,,,75,75,+20%,+20%,750,
+h016,Star Ruby,T3 Special,0,0,0,0,40,40,1.0,,,40,40,,,,
+h017,Pink Diamond,T3 Special,100,100,100,100,262,262,0.75,10%x5,10%x5,490,490,,,4900,
+h018,Jade,T3 Special,0,0,0,0,32,32,0.5,,,65,65,,,,
+h019,Uranium 238,T3 Special,100,100,100,100,0,0,1.0,,,0,0,,,,
+h01A,Silver,T3 Special,0,0,0,0,22,22,1.0,,,22,22,,,,
+h01B,Gold,T3 Special,100,100,100,100,175,175,1.0,25%x2,25%x2,219,219,,,2188,
+h01N,Dark Emerald,T3 Special,100,100,100,100,115,115,0.8,,,144,144,,,1437,
+h01O,Blood Stone,T3 Special,100,100,100,100,200,200,1.5,,,133,133,,,1333,
+h029,Red Crystal,T3 Special,0,0,0,0,62,62,0.8,,,78,78,,,,
+h02J,Red Facet,T3 Special,50,50,50,50,125,125,0.8,,,156,156,,,3125,
+h02K,Mystic Black Opal,T3 Special,275,275,375,375,170,170,1.0,,,170,170,+40%,+25%,453,
+h02L,China Jade,T3 Special,45,45,45,45,50,50,0.5,,,100,100,,,2222,
+h02M,Star,T3 Special,30,30,30,30,62,62,1.0,,,62,62,,,2083,
+h02N,Uranium 235,T3 Special,190,190,290,290,200,200,1.0,,,200,200,,,690,
+h02O,Sterling Silver,T3 Special,25,25,25,25,70,70,1.0,,,70,70,,,2800,
+h02P,Great Pink Diamond,T3 Special,300,300,400,400,2000,443,0.65,15%x20,15%x5.1,11846,1101,,,2752,set to target
+h02Q,Rose Quartz Crystal,T3 Special,200,200,250,250,600,600,0.8,,,750,750,,,3000,
+h02R,Star Yellow Sapphire,T3 Special,180,180,280,280,500,500,0.8,,,625,625,+20%,+20%,2232,
+h02U,Ancient Blood Stone,T3 Special,200,200,300,300,900,371,0.8,10%x10,10%x2,2137,510,+40%,+20%,1700,set to target
+h02V,Enchanted Emerald,T3 Special,225,225,325,325,375,375,0.7,10%x10 + 25%x8,10%x5 + 25%x5,1862,1232,,,3791,
+h02W,Egyptian Gold,T3 Special,400,400,500,500,500,500,0.75,30%x2,30%x2.5,867,967,,,1933,
+h02X,Great Amethyst,T4 Great,1000,330,1250,580,800,2725,1.0,,,800,2725,,,4698,set to target
+e005,Great Topaz,T4 Great,1000,330,1000,330,300,900,0.6,10%x10,10%x5,950,2100,,,6364,set to target
+h02Y,Great Ruby,T4 Great,1000,330,1000,330,300,540,0.6,10%x10,10%x5,950,1260,+20%,+20%,3818,set to target
+h02Z,Great Sapphire,T4 Great,1000,330,1000,330,500,1500,1.0,10%x10,10%x5,950,2100,,,6364,set to target
+h030,Great Opal,T4 Great,1000,330,1305,635,600,2863,1.0,,,600,2863,,,4509,set to target
+h031,Great Diamond,T4 Great,1000,330,1000,330,700,1050,1.0,25%x5,25%x5,1400,2100,,,6364,set to target
+h032,Great Emerald,T4 Great,1000,330,1000,330,500,1500,1.0,10%x10,10%x5,950,2100,,,6364,set to target
+e006,Fire Star,T3 Special,290,290,320,320,200,200,0.5,,,400,400,,,1250,
+h033,Silver Knight,T3 Special,290,290,315,315,250,250,1.0,,,250,250,,,794,
+n000,Air Slate,Slate,0,0,0,0,40,40,0.5,,,0,0,,,,
+n001,Slow Slate,Slate,0,0,0,0,100,100,0.5,,,0,0,,,,
+n002,Hold Slate,Slate,0,0,0,0,3,3,0.05,,,0,0,,,,
+n003,Ancient Slate,Slate,0,0,0,0,2,2,0.05,,,0,0,,,,
+n004,Opal Vein Slate,Slate,0,0,0,0,99,99,0.5,,,0,0,,,,
+n005,Wraith Slate,Slate,0,0,0,0,300,300,0.3,,,0,0,,,,
+h035,Lucky China Jade,T3 Special,250,250,295,295,90,90,0.35,5%x8,5%x5,347,309,,,1046,
+h03R,Aquamarine,T1 Normal,0,0,0,0,23,23,0.5,,,46,46,,,,
+h03S,Flawed Aquamarine,T1 Flawed,0,0,0,0,14,14,0.5,,,29,29,,,,
+h03T,Chipped Aquamarine,T1 Chipped,0,0,0,0,6,6,0.5,,,13,13,,,,
+h03U,Flawless Aquamarine,T2 Flawless,0,0,0,0,32,32,0.5,,,65,65,,,,
+h03V,Perfect Aquamarine,T2 Perfect,0,0,0,0,57,57,0.5,,,114,114,,,,
+h03W,Great Aquamarine,T4 Great,1000,330,1305,635,500,491,0.4,10%x10,10%x5,2375,1718,+30%,+25%,2706,set to target
+h03X,Malachite,T3 Special,0,0,0,0,9,9,0.5,,,18,18,,,,
+h03Y,Vivid Malachite,T3 Special,25,25,25,25,22,22,0.5,,,44,44,,,1760,
+h03Z,Mighty Malachite,T3 Special,280,280,305,305,66,66,0.55,,,120,120,,,393,
+h040,Paraiba Tourmaline,T3 Special,100,100,100,100,50,50,0.75,,,67,67,,,667,
+h041,Paraiba Tourmaline Facet,T3 Special,275,275,375,375,600,600,0.75,,,800,800,,,2133,
+n008,Poison Slate,Slate,0,0,0,0,100,100,0.05,,,0,0,,,,
+n009,Spell Slate,Slate,0,0,0,0,99,99,0.5,,,0,0,,,,
+n00A,Elder Slate,Slate,0,0,0,0,200,200,0.33,,,0,0,,,,
+h04A,Stone of Life,T5 Yellow (top),1000,330,1295,625,900,1998,1.0,10%x10,10%x5.2,1710,2837,,,4539,set to target
+n00C,Damage Slate,Slate,0,0,0,0,1,1,0.05,,,0,0,,,,
+n00E,Range Slate,Slate,0,0,0,0,60,60,0.5,,,0,0,,,,
+n00F,Viper Slate,Slate,0,0,0,0,120,120,0.5,,,0,0,+20%,+5%,,
+h04T,Extreme,T5 Yellow (top),2000,495,2400,895,1000,161,0.1,30%x6 + 10%x10,30%x5.2 + 10%x5,32500,4089,,,4569,set to target
+n00H,Professional King,T5 Yellow (top),4000,660,4400,990,3000,320,0.22,15%x15 + 10%x10,18%x5.3 + 10%x5,52705,3057,+100%,+50%,3088,set to target
+h04W,Legend,T5 Yellow (top),4000,660,6400,1555,6000,2934,1.5,50%x60,33%x5.5,122000,4861,+100%,+50%,3126,set to target
+h04Y,GOD Shadow,T6 Red (god),6000,1030,10400,2020,7000,5426,1.5,66%x77,30%x5.6,238747,8609,+200%,+55%,4262,set to target
+h04V,Helltaker,T6 Red (god),1000,330,1295,625,1000,1000,,5%x8,8%x5.2,0,0,+100%,+25%,,
+h050,Aura level 2,T5 Yellow (top),5000,825,11250,2230,3,3,0.9,,,0,0,+300% + +300%,+50% + +50%,,
+h051,Aura Max,T5 Yellow (top),5000,825,16250,3055,5000,4834,1.0,50%x55,30%x5,140000,10635,+300% + +300%,+55% + +50%,3481,set to target
+h052,Ultimate Sapphire I,T3 Special,3000,415,3280,695,600,720,0.8,50%x25,30%x5,9750,1980,+100%,+25%,2849,set to target
+h053,Ultimate Sapphire III,T3 Special,3000,415,9280,1525,700,1547,0.8,50%x120,35%x5.5,52937,4979,+300%,+40%,3265,set to target
+h054,Ultimate Sapphire IV,T3 Special,6000,495,15280,2020,700,2042,0.8,50%x200,36%x5.6,87937,6779,+400%,+50%,3356,set to target
+h055,Ultimate Sapphire V,T3 Special,6000,495,21280,2515,800,2431,0.8,60%x350,38%x5.8,210400,8581,+500%,+55%,3412,set to target
+h057,Ultimate MAX,T3 Special,6000,495,27280,3010,8000,2768,0.8,60%x60,40%x6,364000,10380,+600%,+60%,3449,set to target
+h058,Galaxy,T5 Yellow (top),7000,990,7325,1315,7000,2682,1.5,44%x44,30%x5.4,92960,4148,+200%,+50%,3154,set to target
+h059,BIG Opal,T3 Special,1000,330,1375,705,300,781,0.6,10%x20,10%x5,1450,1822,+100%,+30%,2585,set to target
+h05A,Master Opal,T6 Red (god),8000,1030,9375,1735,7000,3557,1.5,60%x68,30%x5.5,192267,5573,+200%,+50%,3212,set to target
+h05B,Universe,T5 Yellow (top),7000,990,14325,2305,8000,5063,1.5,10%x100,33%x5.7,58133,8610,+200%,+55%,3736,set to target
+h05C,Secret gem,T5 Yellow (top),8000,1030,14400,2585,7000,9468,3.0,35%x350,36%x5.8,287350,8610,+100%,+55%,3331,set to target
+h056,Dimas Barbosa,T3 Special,1000,330,1375,705,700,690,0.5,40%x10,30%x5,6440,3036,,,4306,set to target
+h04X,Ultimate Sapphire II,T3 Special,3000,415,6280,1110,600,1151,0.8,50%x50,33%x5.3,19125,3480,+200%,+35%,3135,set to target
+h04Z,Atomic,T3 Special,12000,1240,12290,1530,666,783,0.2,50%x500,30%x5,834165,8613,,,5629,set to target
+h05D,Egyptian Diamond,T3 Special,2000,495,2500,995,500,1313,0.75,50%x25 + 30%x2,32%x5 + 30%x2,8767,4349,,,4371,set to target
+h05E,Bloody Sovereign's Orb,T6 Red (god),5000,1030,5300,1330,2000,3131,0.8,50%x50,30%x5,63750,8610,+200%,+50%,6474,set to target
+h05F,Hero Opal,T6 Red (god),8000,1030,17375,2765,8000,5343,1.5,66%x88,33%x5.9,311573,9322,+400%,+55%,3371,set to target
+h05G,Serendibite,T3 Special,8000,1030,10500,2025,7000,5016,1.5,44%x55,35%x5.5,115547,8611,+200% + +100% + +100%,+50%,4252,set to target
+h04S,Infinity Stone,T6 Red (god),10000,1155,11375,1860,7000,6059,1.5,60%x90,33%x5.5,253867,10038,,,5397,set to target
